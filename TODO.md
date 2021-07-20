@@ -1,0 +1,28 @@
+- Data normalization
+  - Fix "fake Cyrillic" (cf. https://github.com/UniversalDependencies/UD_Russian-Taiga/issues/4)
+  - Force lower case (except proper noun or foreign word)
+- Backend (API server)
+  - /forms/:id
+    - form with lemma and sentence
+  - /forms/search
+    - exact-matching form
+  - /lemmas/:id
+    - lemma with associated forms
+  - /lemmas/search
+    - exact-matching lemma
+  - /sentences/:id
+    - sentence and associated forms
+  - /search
+  - /fuzzy-search
+    - non-exact match for form
+  - get form
+  - get lemma
+  - get sentence from form
+  - get forms from sentence
+  - get forms from lemma
+  - get forms from form
+  - fuzzy search for lemma
+    - is levenshtein fast enough?
+    - or need to use trigram index?
+- Frontend
+- Deployment
