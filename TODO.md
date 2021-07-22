@@ -1,5 +1,5 @@
 - [x] Data normalization
-  - Fix "fake Cyrillic" (cf. https://github.com/UniversalDependencies/UD_Russian-Taiga/issues/4)
+  - Fix homoglyph (cf. https://github.com/UniversalDependencies/UD_Russian-Taiga/issues/4)
   - Force lower case (except proper noun or foreign word)
 - [ ] Backend (API server)
   - /forms/:id
