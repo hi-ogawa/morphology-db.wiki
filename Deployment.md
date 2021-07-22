@@ -6,5 +6,5 @@ wget -O run.sh https://raw.githubusercontent.com/hi-ogawa/cloud-run-script/maste
 bash run.sh setup-project
 bash run.sh setup-run
 bash run.sh deploy
-bash run.sh show url 
+bash run.sh show url => https://backend-3fxx36xsda-an.a.run.app
 ```
