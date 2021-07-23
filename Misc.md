@@ -7,4 +7,5 @@ $ npm run console
 1422092
 > await g.db.query(`select count(distinct word) from form`)
 157914
+> await g.Form.xqb().select("COUNT(DISTINCT Form.word)", "c").getRawOne()
 ```
